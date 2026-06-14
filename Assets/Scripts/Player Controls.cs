@@ -64,7 +64,7 @@ public class PlayerControls : MonoBehaviour
             transform.rotation = Quaternion.Slerp(
                 transform.rotation,
                 targetRotation,
-                10f * Time.deltaTime
+                8f * Time.deltaTime
             );
         }
 
